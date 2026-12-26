@@ -7,8 +7,6 @@
   <a href="mailto:prajwal.k.tech@gmail.com">
     <img src="https://img.shields.io/badge/Email-prajwal.k.tech%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- Uncomment & add your LinkedIn URL once ready -->
-  <!-- <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
 </p>
 
 </div>
@@ -17,7 +15,7 @@
 
 ### 👨‍💻 About Me
 - 🎓 Final-year **B.E. in Artificial Intelligence & Data Science** student at **Maharaja Institute of Technology, Thandavapura** (2022–2026 | CGPA: 8.3)
-- 💼 **Web Development & Data Science Intern** at **Contriver** (Feb–May 2026) — built *Manas AI*
+- 💼 **Web Development & Data Science Intern** at **Contriver** (Feb–May 2026) — worked on *Manas AI*
 - 🌱 Focused on **Machine Learning, NLP, Mobile AI (TF Lite + Flutter), and Full-Stack Web Apps**
 - 📍 Based in **Mysuru, Karnataka, India**
 - 📫 Reach me at **prajwal.k.tech@gmail.com**
@@ -25,10 +23,8 @@
 ---
 
 ### 🚀 Featured Projects
-- **[agroai-pro](https://github.com/prajwalktech-stack/AgroAI-Pro)** — Multilingual (5 languages) offline-first AI agriculture assistant using **MobileNetV2 (TF Lite, 96.8% accuracy)**, **XGBoost**, **Random Forest**, **Flutter**, **Firebase**, and **Gemini AI**.
-- **[manas-ai](https://github.com/prajwalktech-stack/Manas-AI)** — Modular NLP-based conversational AI assistant built with **Python**, **JavaScript**, **Flask/Node.js**, and **MongoDB/MySQL** featuring intent recognition & multi-turn context management.
-
-*(Rename the links above later if your repository names are slightly different.)*
+- **[agroai-pro](https://github.com/prajwalktech-stack/agroai-pro)** — Cross-platform AI agriculture, research, and home-gardening app built with **Flutter**, **Google Cloud / Firebase**, **TF Lite (MobileNetV2)**, **XGBoost**, and **Gemini AI**.
+- **[manas-ai](https://github.com/prajwalktech-stack/manas-ai)** — AI assistant for chat, reminders, and persistent vector memory search with **ChromaDB** and **LangChain**, built with **Next.js**, **TypeScript**, **FastAPI**, **Python**, and **Gemini**.
 
 ---
 
@@ -79,8 +75,6 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <!-- Stats Card (anuraghazra) -->
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajwalktech-stack&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <!-- Streak Stats (DenverCoder1) -->
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=prajwalktech-stack&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=prajwalktech-stack&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
