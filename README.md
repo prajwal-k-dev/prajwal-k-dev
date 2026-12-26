@@ -25,8 +25,8 @@
 ---
 
 ### 🚀 Featured Projects
-- **[agroaI pro](https://github.com/prajwalktech-stack/AgroAI-Pro)** — Multilingual (5 languages) offline-first AI agriculture assistant using **MobileNetV2 (TF Lite, 96.8% accuracy)**, **XGBoost**, **Random Forest**, **Flutter**, **Firebase**, and **Gemini AI**.
-- **[manas ai](https://github.com/prajwalktech-stack/Manas-AI)** — Modular NLP-based conversational AI assistant built with **Python**, **JavaScript**, **Flask/Node.js**, and **MongoDB/MySQL** featuring intent recognition & multi-turn context management.
+- **[agroai-pro](https://github.com/prajwalktech-stack/AgroAI-Pro)** — Multilingual (5 languages) offline-first AI agriculture assistant using **MobileNetV2 (TF Lite, 96.8% accuracy)**, **XGBoost**, **Random Forest**, **Flutter**, **Firebase**, and **Gemini AI**.
+- **[manas-ai](https://github.com/prajwalktech-stack/Manas-AI)** — Modular NLP-based conversational AI assistant built with **Python**, **JavaScript**, **Flask/Node.js**, and **MongoDB/MySQL** featuring intent recognition & multi-turn context management.
 
 *(Rename the links above later if your repository names are slightly different.)*
 
