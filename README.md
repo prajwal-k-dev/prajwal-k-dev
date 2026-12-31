@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Prajwal+K!;Full-Stack+Developer;Building+ML%2C+NLP+%26+Full-Stack+Apps;Turning+Ideas+into+Real+World+Impact" alt="Typing SVG" />
  
 <p>
-  <a href="https://www.linkedin.com/in/prajwal-k-474838394" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Prajwal_K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/prajwal-k" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Prajwal_K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:prajwal.k.tech@gmail.com"><img src="https://img.shields.io/badge/Email-prajwal.k.tech%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
  
